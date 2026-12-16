@@ -84,6 +84,7 @@
     "vitest": "$vitest"
   },
   "allowScripts": {
-    "unrs-resolver": false
+    "unrs-resolver": false,
+    "esbuild": false
   }
 }
