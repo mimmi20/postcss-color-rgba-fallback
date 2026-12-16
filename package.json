@@ -80,6 +80,10 @@
     "./package.json": "./package.json"
   },
   "overrides": {
-    "vite": "$vite"
+    "vite": "$vite",
+    "vitest": "$vitest"
+  },
+  "allowScripts": {
+    "unrs-resolver": false
   }
 }
